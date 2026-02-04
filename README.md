@@ -31,10 +31,13 @@ sudo dnf install qrencode-devel
 ```bash
 sudo apt install libqrencode-dev
 ```
-###Arch Linux
+--- 
+
+### Arch Linux
 ```bash
 sudo pacman -S qrencode
 ```
+---
 ## Build
 
 Clone the repository:
