@@ -20,4 +20,4 @@ jobs:
 
     - name: Build
       run: |
-        gcc main.c -o qr -lqrencode
+        gcc qr.c -o qr -lqrencode
